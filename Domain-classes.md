@@ -18,7 +18,7 @@ An object of `RiderSession` contains the following information:
 
 `ElementStandings` is an abstract class which is expanded by `RiderStandings`,`TeamStandings` and `ConstructorStandings`. It constains the following information:
 
-| Paramter   | Type     | Description            | Example if `RiderStandings` | Example if `ConstructorStandings` | Example if `TeamStandings` |
+| Paramter   | Type     | Description            | Example for RiderStandings | Example for ConstructorStandings | Example for TeamStandings |
 |:----------:|:--------:| ---------------------- |:---------------------------:|:---------------------------------:|:--------------------------:|
 | `name`     | `String` | Element's name         | `Marc Márquez`              | `Yamaha`                          | `Ducati Team`              |
 | `position` | `int`    | Element's position     | `1`                         | `2`                               | `2`                        |
