@@ -1,7 +1,7 @@
 Welcome to the MotoGP API wiki!
 
 Current version: `3.0`\
-Latest update: September 9, 2020
+Latest update: November 12, 2020
 
 **MotoGP-API** is a library that reads the results of the MotoGP, 500cc, Moto2 and Moto3 classes from a website. 
 The current version has been developed and tested to read the data from [Motorsport Stats](https://results.motorsportstats.com/series/motogp/).
