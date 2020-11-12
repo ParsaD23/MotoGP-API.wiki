@@ -16,7 +16,7 @@ The current version has been developed and tested to read the data from [Motorsp
 | 4   | 42  | Álex Rins        | Spain         | Team Suzuki ECSTAR           | 22   | 2557359   |
 | 5   | 46  | Valentino Rossi  | Italy         | Monster Energy Yamaha MotoGP | 22   | 2557502   |
 
-**Championship standings example (2019 season):**
+**Riders' standings example (2019 season):**
 
 | Pos | Rider            | Points |
 |:---:|:---------------- |:------:|
