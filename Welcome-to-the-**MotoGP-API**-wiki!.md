@@ -1,5 +1,3 @@
-# Welcome to the **MotoGP-API** wiki!
-
 Current version: `3.0`\
 Latest update: September 9, 2020
 
